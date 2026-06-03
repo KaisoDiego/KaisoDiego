@@ -17,5 +17,4 @@
 - Developing predictive NLP models to estimate agile structural complexity.
 
 ---
-📫 **Contact for B2B / Remote W-8BEN opportunities:** 
-[diego.acevedok@gmail.com](mailto:diego.acevedok@gmail.com) | [LinkedIn][([(https://www.linkedin.com/in/diego-ignacio-acevedo-pizarro/)](https://www.linkedin.com/in/diego-ignacio-acevedo-pizarro/))](https://www.linkedin.com/in/diego-ignacio-acevedo-pizarro/)
+📫 **Contact for B2B / Remote W-8BEN opportunities:** [diego.acevedok@gmail.com](mailto:diego.acevedok@gmail.com) | [LinkedIn](https://www.linkedin.com/in/diego-ignacio-acevedo-pizarro/)
